@@ -1,7 +1,3 @@
-# Class 02 reading notes
-
-#### [HOME](https://cesarderio.github.io/reading-notes/)
-
 ## Dev Tools
 
 Below you will find some reading materials and additional resources that support today’s topic and the upcoming lecture.
