@@ -6,9 +6,9 @@ Hi my name is **Raphael**! I am a veteran, father, fashion photographer and cert
 
 ## Ops 201 - Foundations of Computer Operations
 
-#### [Class 1 Notes](/201d8/class01.md)
+#### [Class 1 Notes](https://github.com/cesarderio/reading-notes/wiki/Class-01-reading-notes)
 
-#### [Class 2 Notes](/201d8/class02.md)
+#### [Class 2 Notes](https://github.com/cesarderio/reading-notes/wiki/Class-02-reading-notes)
 
 #### [Class 3 Notes](/201d8/class03.md)
 
