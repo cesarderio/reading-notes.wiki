@@ -1,7 +1,7 @@
 # Reading Notes
 
 
-Hi my name is **Raphael**! I am a veteran, father, fashion photographer and certified full-stack JavaScript software engineer. Now I am focusing on Cyber operations and security.
+Hi my name is **Raphael**! I am a veteran, father, fashion photographer and certified full-stack JavaScript software engineer. Now I am focusing on Cyber operations and security. This wiki will be a place for my reading notes and work from Ops 201: Foundations of Computer Operations.
 
 
 ## Ops 201 - Foundations of Computer Operations
