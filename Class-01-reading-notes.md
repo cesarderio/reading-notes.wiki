@@ -1,7 +1,3 @@
-# Class 01 reading notes
-
-#### [HOME](https://cesarderio.github.io/reading-notes/)
-
 ## Backup Your System
 
 The linked content is a good resource for learning about what **System Restore** is and how it works within the Windows OS and its different versions. I've added my own Q&A's below that I think are useful to know and one set of procedures for **System Restore** .
