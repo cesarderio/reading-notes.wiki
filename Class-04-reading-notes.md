@@ -1,5 +1,3 @@
-# Class 04 reading notes
-
 ## Troubleshooting Techniques
 
 Below you will find some reading materials and additional resources that support today’s topic and the upcoming lecture.
