@@ -1,5 +1,3 @@
-#### [HOME](https://cesarderio.github.io/reading-notes/)
-
 ## Windows Security Center
 
 Below you will find some reading material, code samples, and some additional resources that support today’s topic and the upcoming lecture.
