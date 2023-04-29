@@ -10,19 +10,19 @@ Hi my name is **Raphael**! I am a veteran, father, fashion photographer and cert
 
 #### [Class 2 Notes](https://github.com/cesarderio/reading-notes/wiki/Class-02-reading-notes)
 
-#### [Class 3 Notes](/201d8/class03.md)
+#### [Class 3 Notes](https://github.com/cesarderio/reading-notes/wiki/Class-03-reading-notes)
 
-#### [Class 4 Notes](/201d8/class04.md)
+#### [Class 4 Notes](https://github.com/cesarderio/reading-notes/wiki/Class-04-reading-notes)
 
-#### [Class 5 Notes](/201d8/class05.md)
+#### [Class 5 Notes](https://github.com/cesarderio/reading-notes/wiki/Class-05-reading-notes)
 
-#### [Class 6 Notes](/201d8/class06.md)
+#### [Class 6 Notes](https://github.com/cesarderio/reading-notes/wiki/Class-06-reading-notes)
 
-#### [Class 7 Notes](/201d8/class07.md)
+#### [Class 7 Notes](https://github.com/cesarderio/reading-notes/wiki/Class-07-reading-notes)
 
-#### [Class 8 Notes](/201d8/class08.md)
+#### [Class 8 Notes](https://github.com/cesarderio/reading-notes/wiki/Class-08-reading-notes)
 
-#### [Class 9 Notes](/201d8/class09.md)
+#### [Class 9 Notes](https://github.com/cesarderio/reading-notes/wiki/Class-09-reading-notes)
 
-#### [Class 10 Notes](/201d8/class10.md)
+#### [Class 10 Notes](https://github.com/cesarderio/reading-notes/wiki/Class-10-reading-notes)
 
