@@ -6,7 +6,13 @@ Hi my name is **Raphael**! I am a veteran, father, fashion photographer and cert
 
 ## Ops 301 - Networking & Systems Administration
 
-#### [Class 1 Notes](https://github.com/cesarderio/reading-notes/wiki/Class-01-reading-notes)
+#### [Class 1 Notes](https://github.com/cesarderio/reading-notes/wiki/301d8-Class-01-reading-notes)
+
+#### [Class 2 Notes](https://github.com/cesarderio/reading-notes/wiki/301d8-Class-02-reading-notes)
+
+#### [Class 3 Notes](https://github.com/cesarderio/reading-notes/wiki/301d8-Class-03-reading-notes)
+
+#### [Class 4 Notes](https://github.com/cesarderio/reading-notes/wiki/301d8-Class-04-reading-notes)
 
 ## Ops 201 - Foundations of Computer Operations
 
