@@ -1,8 +1,12 @@
 # Reading Notes
 
 
-Hi my name is **Raphael**! I am a veteran, father, fashion photographer and certified full-stack JavaScript software engineer. Now I am focusing on Cyber operations and security. This wiki will be a place for my reading notes and work from Ops 201: Foundations of Computer Operations.
+Hi my name is **Raphael**! I am a veteran, father, fashion photographer and certified full-stack JavaScript software engineer. Now I am focusing on Cyber operations and security. This wiki will be a place for easy access to my reading notes.
 
+
+## Ops 301 - Networking & Systems Administration
+
+#### [Class 1 Notes](https://github.com/cesarderio/reading-notes/wiki/Class-01-reading-notes)
 
 ## Ops 201 - Foundations of Computer Operations
 
